@@ -1,0 +1,78 @@
+# ------------------------
+# Python / Conda
+# ------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+develop-eggs/
+.installed.cfg
+*.manifest
+*.spec
+
+# Conda environments
+.env
+.venv
+env/
+mlflow_env1/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+*.conda
+*.lock
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+jupyter_output/
+
+# Logs & Debug
+*.log
+*.out
+*.err
+nohup.out
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# ------------------------
+# MLflow
+# ------------------------
+mlruns/
+mlartifacts/
+
+# ------------------------
+# Data / Models
+# ------------------------
+data/
+datasets/
+*.csv
+*.tsv
+*.json
+*.parquet
+*.h5
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.pb
+
+# ------------------------
+# Other
+# ------------------------
+.DS_Store
+Thumbs.db
